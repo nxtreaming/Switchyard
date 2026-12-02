@@ -23,7 +23,7 @@ target of this route.</p>
 </div></details><details class="toggle method-toggle" open><summary><section id="method.execute" class="method"><a class="src rightside" href="../src/switchyard_runner/route.rs.html#304-322">Source</a><h4 class="code-header">pub async fn <a href="#method.execute" class="fn">execute</a>(
     &amp;self,
     request: <a class="struct" href="../switchyard_protocol/envelope/struct.Request.html" title="struct switchyard_protocol::envelope::Request">Request</a>,
-    observer: <a class="enum" href="https://doc.rust-lang.org/nightly/core/option/enum.Option.html" title="enum core::option::Option">Option</a>&lt;<a class="type" href="../switchyard_llm_client/observation/type.RunObserver.html" title="type switchyard_llm_client::observation::RunObserver">RunObserver</a>&gt;,
+    observer: <a class="enum" href="https://doc.rust-lang.org/nightly/core/option/enum.Option.html" title="enum core::option::Option">Option</a>&lt;RunObserver&gt;,
 ) -&gt; <a class="enum" href="https://doc.rust-lang.org/nightly/core/result/enum.Result.html" title="enum core::result::Result">Result</a>&lt;<a class="struct" href="struct.RunOutput.html" title="struct switchyard_runner::RunOutput">RunOutput</a>, <a class="enum" href="enum.RunnerError.html" title="enum switchyard_runner::RunnerError">RunnerError</a>&gt;</h4></section></summary><div class="docblock"><p>Executes the configured route without consuming or proxying streamed responses.</p>
 </div></details><details class="toggle method-toggle" open><summary><section id="method.decide" class="method"><a class="src rightside" href="../src/switchyard_runner/route.rs.html#325-335">Source</a><h4 class="code-header">pub async fn <a href="#method.decide" class="fn">decide</a>(
     &amp;self,
